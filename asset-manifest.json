@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/crm-react26/static/css/main.89b5b662.css",
+    "main.js": "/crm-react26/static/js/main.fe6d6408.js",
+    "static/media/avatar-128.jpg": "/crm-react26/static/media/avatar-128.b9094e3a3cd1f186c520.jpg",
+    "index.html": "/crm-react26/index.html",
+    "main.89b5b662.css.map": "/crm-react26/static/css/main.89b5b662.css.map",
+    "main.fe6d6408.js.map": "/crm-react26/static/js/main.fe6d6408.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.89b5b662.css",
+    "static/js/main.fe6d6408.js"
+  ]
+}
